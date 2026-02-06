@@ -1,0 +1,67 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/thanhtrung/Code/Learn/Verilog/Test_TKS/Lesson_2/StudentID_Lab2/grayscale
+T_opt
+Z1 !s110 1752631641
+VBcI@cjShSQ9zFfU`f7BSY1
+04 12 4 work grayscale_tb fast 0
+=1-70a6cc048c79-68770959-8724e-14f1
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;10.7c;67
+vgrayscale
+Z3 DXx6 sv_std 3 std 0 22 d=_JfHTnXCN[H5FjiaJJc0
+R1
+!i10b 1
+!s100 Mfbe8GKkze[f8AgjTg=Y=2
+IkRgYPeV6Nd0^QB9VCZJNR3
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 !s105 grayscale_tb_v_unit
+S1
+R0
+w1752594286
+8/home/thanhtrung/Code/Learn/Verilog/Test_TKS/Lesson_2/StudentID_Lab2/grayscale/grayscale.v
+F/home/thanhtrung/Code/Learn/Verilog/Test_TKS/Lesson_2/StudentID_Lab2/grayscale/grayscale.v
+L0 1
+Z6 OL;L;10.7c;67
+r1
+!s85 0
+31
+Z7 !s108 1752631641.000000
+Z8 !s107 /home/thanhtrung/Code/Learn/Verilog/Test_TKS/Lesson_2/StudentID_Lab2/grayscale/grayscale.v|grayscale_tb.v|grayscale.v|
+Z9 !s90 -reportprogress|300|-sv|grayscale.v|grayscale_tb.v|
+!i113 0
+Z10 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vgrayscale_tb
+R3
+R1
+!i10b 1
+!s100 54@;5ZV83g7GKOcZX=7l40
+IY<b`S71h51Sl50E=RZ1A83
+R4
+R5
+S1
+R0
+w1752631630
+8grayscale_tb.v
+Fgrayscale_tb.v
+L0 6
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R2

@@ -1,0 +1,104 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/thanhtrung/Code/Learn/Verilog/Test_TKS/Lesson_3/StudentID_Lab4/sim
+T_opt
+!s110 1752543615
+VTidUcezck^TnRD<QE04Gk2
+Z1 04 2 4 work tb fast 0
+=1-70a6cc048c79-6875b17f-bb1a1-2a99
+Z2 o-quiet -auto_acc_if_foreign -work work +acc
+Z3 tCvgOpt 0
+n@_opt
+Z4 OL;O;10.7c;67
+R0
+T_opt1
+Z5 !s110 1752654526
+VajR6<;aAl1eP:[TP:4goN3
+R1
+=1-70a6cc048c79-687762be-870cd-2485
+R2
+R3
+n@_opt1
+R4
+verror_diffsion
+Z6 DXx6 sv_std 3 std 0 22 d=_JfHTnXCN[H5FjiaJJc0
+!s110 1752633694
+!i10b 1
+!s100 OM1Nd7F[_92<^SYNFgnRi1
+IMW:dTcGeeJ@c8TjIoiKW`3
+Z7 VDg1SIo80bB@j0V0VzS_@n1
+Z8 !s105 error_diffusion_tb_v_unit
+S1
+R0
+w1752594359
+8/home/thanhtrung/Code/Learn/Verilog/Test_TKS/Lesson_3/StudentID_Lab4/src/error_diffusion_LOC.v
+F/home/thanhtrung/Code/Learn/Verilog/Test_TKS/Lesson_3/StudentID_Lab4/src/error_diffusion_LOC.v
+L0 1
+Z9 OL;L;10.7c;67
+r1
+!s85 0
+31
+!s108 1752633694.000000
+!s107 /home/thanhtrung/Code/Learn/Verilog/Test_TKS/Lesson_3/StudentID_Lab4/src/error_diffusion_LOC.v|error_diffusion_tb.v|../src/error_diffusion.v|
+Z10 !s90 -reportprogress|300|-sv|../src/error_diffusion.v|error_diffusion_tb.v|+define+tb1|
+!i113 0
+Z11 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z12 !s92 -sv +define+tb1 -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R3
+verror_diffusion
+R6
+R5
+!i10b 1
+!s100 eQ=^Z4>Zfl3mI4?S[lm952
+IFRmRaiS_YB2KXb5bI^e3o3
+R7
+R8
+S1
+R0
+w1752654445
+8/home/thanhtrung/Code/Learn/Verilog/Test_TKS/Lesson_3/StudentID_Lab4/src/error_diffusion.v
+F/home/thanhtrung/Code/Learn/Verilog/Test_TKS/Lesson_3/StudentID_Lab4/src/error_diffusion.v
+L0 1
+R9
+r1
+!s85 0
+31
+Z13 !s108 1752654526.000000
+Z14 !s107 /home/thanhtrung/Code/Learn/Verilog/Test_TKS/Lesson_3/StudentID_Lab4/src/error_diffusion.v|error_diffusion_tb.v|../src/error_diffusion.v|
+R10
+!i113 0
+R11
+R12
+R3
+vtb
+R6
+R5
+!i10b 1
+!s100 0FJ[_J^6D18X;AEBL7U9d0
+I3b9ILRb<JMojcUmSCH=;P3
+R7
+R8
+S1
+R0
+w1752633787
+8error_diffusion_tb.v
+Ferror_diffusion_tb.v
+L0 12
+R9
+r1
+!s85 0
+31
+R13
+R14
+R10
+!i113 0
+R11
+R12
+R3
